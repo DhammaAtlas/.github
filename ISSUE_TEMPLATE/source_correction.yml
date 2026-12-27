@@ -1,0 +1,41 @@
+name: Source, Citation, or OCR Correction
+description: Report a textual discrepancy, broken source receipt, edition mismatch, or OCR reading to review.
+labels: ["source-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping verify DhammaAtlas sources. Please include exact locators so reviewers can check the pinned primary edition.
+  - type: input
+    id: item-id
+    attributes:
+      label: Story, Sutta, or Concept ID
+      placeholder: e.g. ja28, dhp#1, jat224.6#s5107, tanha
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Type of correction
+      options:
+        - OCR / Sinhala transcription reading
+        - Pāli / Sinhala / English alignment or citation link
+        - Doctrinal / semantic edge scope
+        - Character or catalogue crosswalk metadata
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: current-vs-proposed
+    attributes:
+      label: Observed text / receipt vs. proposed reading
+      placeholder: Describe what is currently displayed and what the pinned source edition reads.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Primary source reference
+      placeholder: Edition, volume/page/line number, or authoritative URL (e.g. Tipitaka.lk or 1928 scan page).
+    validations:
+      required: false

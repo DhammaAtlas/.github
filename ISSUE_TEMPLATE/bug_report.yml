@@ -1,0 +1,29 @@
+name: Bug or Accessibility Report
+description: Report a broken feature, visual/layout issue, or keyboard/screen-reader accessibility problem.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      placeholder: Concise description of the issue and expected behavior.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Live URL or route (if applicable)
+      placeholder: e.g. https://dhamma-atlas-tipitaka.web.app/?node=nibbana
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, device, language & theme
+      placeholder: e.g. Chrome desktop 1440px, Sinhala, Dark mode
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. Observe ...
