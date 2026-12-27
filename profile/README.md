@@ -4,13 +4,13 @@
 
 DhammaAtlas builds open-source digital humanities tools for exploring classical Buddhist texts and teachings. We pair primary Pāli and Sinhala sources, structured knowledge graphs, and accessible interactive readers to make careful study easier for readers, researchers, and developers.
 
-**[Open the DhammaAtlas Portal →](https://dhammaatlas.github.io/dhamma-atlas/)**
+**[Open the DhammaAtlas Portal (Firebase) →](https://dhamma-atlas-nibbana.web.app/)** · [GitHub Pages Mirror](https://dhammaatlas.github.io/dhamma-atlas/)
 
 ## Featured public projects
 
 | Project | Explore | Technology |
 | --- | --- | --- |
-| [DhammaAtlas Portal](https://github.com/DhammaAtlas/dhamma-atlas) | Unified bilingual (English / සිංහල) entry point to all public DhammaAtlas explorers, datasets, MCP endpoints, and the preserved archival Sinhala book reader. [Live Portal (GitHub Pages)](https://dhammaatlas.github.io/dhamma-atlas/) | HTML · CSS · JavaScript |
+| [DhammaAtlas Portal](https://github.com/DhammaAtlas/dhamma-atlas) | Unified bilingual (English / සිංහල) entry point to all public DhammaAtlas explorers, datasets, MCP endpoints, and the preserved archival Sinhala book reader. [Live Portal (Firebase)](https://dhamma-atlas-nibbana.web.app/) · [GitHub Pages](https://dhammaatlas.github.io/dhamma-atlas/) | HTML · CSS · JavaScript |
 | [Tipiṭaka Knowledge Graph](https://github.com/DhammaAtlas/tipitaka-knowledge-graph) | Citation-first 3D/2D explorer of Buddha Jayanthi Tipiṭaka (Pāli & Sinhala) texts, 203 canonical concepts, and source-pinned receipts. [Live demo (Firebase)](https://dhamma-atlas-tipitaka.web.app/) · [ChatGPT Site](https://dhammapada-cosmos.laceypigeon64.chatgpt.site/) | JavaScript · Python · JSON · MCP |
 | [Jātaka Knowledge Graph](https://github.com/DhammaAtlas/jataka-knowledge-graph) | Sinhala-first interactive Jātaka tale reader, 550-title catalogue crosswalk, character appearances, and Saṃsāra Thread. [Live demo (Firebase)](https://dhamma-atlas-jataka.web.app/) · [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/) · [ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) | JavaScript · HTML · CSS |
 | [Tipiṭaka Release Assets](https://github.com/DhammaAtlas/tipitaka-release-assets) | Versioned, quote-free, SHA-256-verified public graph datasets and manifests that power Tipiṭaka Cosmos. | JSON · SHA-256 |
