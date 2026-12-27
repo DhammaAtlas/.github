@@ -8,8 +8,8 @@ DhammaAtlas builds open-source digital tools for exploring Buddhist texts and te
 
 | Project | Explore | Technology |
 | --- | --- | --- |
-| [Tipiṭaka Knowledge Graph](https://github.com/DhammaAtlas/tipitaka-knowledge-graph) | Explore relationships between Pāli and Sinhala texts, concepts and citation-linked evidence. [Live demo](https://dhammapada-cosmos.laceypigeon64.chatgpt.site/) | JavaScript · Python · JSON · MCP |
-| [Jātaka Knowledge Graph](https://github.com/DhammaAtlas/jataka-knowledge-graph) | Discover the Jātaka tales, their characters and themes through an interactive reader and graph. [Live demo](https://jataka-cosmos.laceypigeon64.chatgpt.site/) | JavaScript · HTML · CSS |
+| [Tipiṭaka Knowledge Graph](https://github.com/DhammaAtlas/tipitaka-knowledge-graph) | Explore relationships between Pāli and Sinhala texts, concepts and citation-linked evidence. [Live demo (Firebase)](https://dhamma-atlas-tipitaka.web.app/) · [ChatGPT Site](https://dhammapada-cosmos.laceypigeon64.chatgpt.site/) | JavaScript · Python · JSON · MCP |
+| [Jātaka Knowledge Graph](https://github.com/DhammaAtlas/jataka-knowledge-graph) | Discover the Jātaka tales, their characters and themes through an interactive reader and graph. [Live demo (Firebase)](https://dhamma-atlas-jataka.web.app/) · [ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) | JavaScript · HTML · CSS |
 | [Tipiṭaka Release Assets](https://github.com/DhammaAtlas/tipitaka-release-assets) | Versioned public datasets and integrity-checked assets that power the Tipiṭaka explorer. | JSON · SHA-256 |
 
 ## Our approach
