@@ -1,40 +1,39 @@
-# DhammaAtlas
+# DhammaAtlas · ධම්ම ඇට්ලස්
 
-**Exploring the Dhamma through connected, citation-first knowledge.**
+**Open, citation-first digital humanities infrastructure for Pāli & Sinhala Theravāda Buddhist texts.**
 
-DhammaAtlas builds open-source digital humanities tools for exploring classical Buddhist texts and teachings. We pair primary Pāli and Sinhala sources, structured knowledge graphs, and accessible interactive readers to make careful study easier for readers, researchers, and developers.
+DhammaAtlas unites primary Buddha Jayanthi Tipiṭaka (Pāli & Sinhala) editions, the 550-title Sinhala Jātaka catalogue, classical South & Southeast Asian historical geography, and anti-hallucination verification tools — keeping early canonical text, commentarial/chronicle tradition, archaeological evidence, and editorial notes strictly separated.
 
-**[Open the DhammaAtlas Portal (Firebase) →](https://dhamma-atlas-nibbana.web.app/)** · [GitHub Pages Mirror](https://dhammaatlas.github.io/dhamma-atlas/)
+**[Open DhammaAtlas Portal →](https://dhamma-atlas-nibbana.web.app/)** · [Quote & Passage Verifier](https://dhamma-atlas-nibbana.web.app/verify/) · [Study Pathways](https://dhamma-atlas-nibbana.web.app/pathways/) · [Daily Folio](https://dhamma-atlas-nibbana.web.app/daily/) · [Developers & Citations](https://dhamma-atlas-nibbana.web.app/developers/)
 
-## Featured public projects
+## Public Ecosystem
 
-| Project | Explore | Technology |
+| Repository | Purpose & Live App | Stack |
 | --- | --- | --- |
-| [DhammaAtlas Portal](https://github.com/DhammaAtlas/dhamma-atlas) | Unified bilingual (English / සිංහල) entry point to all public DhammaAtlas explorers, datasets, MCP endpoints, and the preserved archival Sinhala book reader. [Live Portal (Firebase)](https://dhamma-atlas-nibbana.web.app/) · [GitHub Pages](https://dhammaatlas.github.io/dhamma-atlas/) | HTML · CSS · JavaScript |
-| [Tipiṭaka Knowledge Graph](https://github.com/DhammaAtlas/tipitaka-knowledge-graph) | Citation-first 3D/2D explorer of Buddha Jayanthi Tipiṭaka (Pāli & Sinhala) texts, 203 canonical concepts, and source-pinned receipts. [Live demo (Firebase)](https://dhamma-atlas-tipitaka.web.app/) · [ChatGPT Site](https://dhammapada-cosmos.laceypigeon64.chatgpt.site/) | JavaScript · Python · JSON · MCP |
-| [Jātaka Knowledge Graph](https://github.com/DhammaAtlas/jataka-knowledge-graph) | Sinhala-first interactive Jātaka tale reader, 550-title catalogue crosswalk, character appearances, and Saṃsāra Thread. [Live demo (Firebase)](https://dhamma-atlas-jataka.web.app/) · [GitHub Pages](https://dhammaatlas.github.io/jataka-knowledge-graph/) · [ChatGPT Site](https://jataka-cosmos.laceypigeon64.chatgpt.site/) | JavaScript · HTML · CSS |
-| [Buddhist Historical Atlas](https://github.com/DhammaAtlas/buddhist-historical-atlas) | Evidence-tiered South Asian historical gazetteer and bilingual SVG map separating canonical attestations, chronicle traditions, and archaeological status. [Live Atlas (Firebase)](https://dhamma-atlas-historical.web.app/) · [GitHub Pages](https://dhammaatlas.github.io/buddhist-historical-atlas/) | HTML · CSS · JavaScript · JSON |
-| [Dhamma Ontology](https://github.com/DhammaAtlas/dhamma-ontology) | SHA-256-pinned shared canonical ontology (203 concepts, 82 contextual phrases) with ASCII IDs, Sinhala-script Pāli, Sinhala, English, and JSON Schema. | JavaScript · JSON · SHA-256 |
-| [Dhamma Research MCP &amp; AI Skill](https://github.com/DhammaAtlas/dhamma-research-mcp) | Zero-dependency 11-tool read-only MCP gateway (stdio &amp; Streamable HTTP) spanning all 4 pillars + reusable [`dhamma-atlas-research` `SKILL.md`](https://github.com/DhammaAtlas/dhamma-research-mcp/blob/main/skills/dhamma-atlas-research/SKILL.md). | JavaScript · MCP · JSON-RPC |
-| [Tipiṭaka Release Assets](https://github.com/DhammaAtlas/tipitaka-release-assets) | Versioned, quote-free, SHA-256-verified public graph datasets and manifests that power Tipiṭaka Cosmos. | JSON · SHA-256 |
+| [**dhamma-atlas**](https://github.com/DhammaAtlas/dhamma-atlas) | Bilingual (English / සිංහල) archival portal with 794-entry universal search, Pāli sutta quick-jump, **40-entry line-by-line Quote & Passage Verifier**, 6 printable Doctrine↔Story↔Place Pathways, Daily Study Folio, and BibTeX/RIS/CSL-JSON Citation Generator. [Live Portal](https://dhamma-atlas-nibbana.web.app/) · [Pages Mirror](https://dhammaatlas.github.io/dhamma-atlas/) | HTML · CSS · Vanilla JS · PWA |
+| [**tipitaka-knowledge-graph**](https://github.com/DhammaAtlas/tipitaka-knowledge-graph) | Interactive 3D constellation and 2D reader mapping 13 Khuddaka Nikāya BJT books, **214 canonical concepts**, and 30,000+ verified links directly to bilingual Tipitaka.lk primary-source receipts. [Tipiṭaka Cosmos](https://dhamma-atlas-tipitaka.web.app/) · [Mirror](https://dhammapada-cosmos.laceypigeon64.chatgpt.site/) | JavaScript · Python · JSON · MCP |
+| [**jataka-knowledge-graph**](https://github.com/DhammaAtlas/jataka-knowledge-graph) | Sinhala-first Puskola Jātaka library uniting the **550-title catalogue**, 30 verified illustrated stories, 48-stop Saṃsāra Thread, and Scholar Desk OCR proofs keeping canonical Pāli verse separate from commentary. [Jātaka Cosmos](https://dhamma-atlas-jataka.web.app/) · [Mirror](https://jataka-cosmos.laceypigeon64.chatgpt.site/) | JavaScript · HTML · CSS · JSON |
+| [**buddhist-historical-atlas**](https://github.com/DhammaAtlas/buddhist-historical-atlas) | Bilingual collision-free SVG gazetteer of **30 classical South & Southeast Asian sites** and a **9-stop Buddhist Councils & Tipiṭaka transmission overlay** separating early canonical attestation, chronicle tradition, and archaeological status. [Historical Atlas](https://dhamma-atlas-historical.web.app/) | HTML · CSS · SVG · JSON |
+| [**dhamma-ontology**](https://github.com/DhammaAtlas/dhamma-ontology) | SHA-256-pinned canonical ontology (`v0.2.0`, Tipiṭaka `v153`) covering **214 canonical concepts** and **82 contextual phrases** with ASCII IDs, Sinhala-script Pāli, Sinhala, English, Romanized aliases, and JSON Schema. | JavaScript · JSON · SHA-256 |
+| [**dhamma-research-mcp**](https://github.com/DhammaAtlas/dhamma-research-mcp) | Zero-dependency **11-tool read-only MCP gateway** (`v0.5.0`, MIT) supporting stdio, Streamable HTTP, and Cloudflare Workers across all 4 public pillars + 40-entry line-by-line passage auditing and [`dhamma-atlas-research` `SKILL.md`](https://github.com/DhammaAtlas/dhamma-research-mcp/blob/main/skills/dhamma-atlas-research/SKILL.md). | JavaScript · MCP · Cloudflare Workers |
+| [**tipitaka-release-assets**](https://github.com/DhammaAtlas/tipitaka-release-assets) | Immutable, quote-free, SHA-256-verified release snapshots powering Tipiṭaka Cosmos and downstream research tools. | JSON · SHA-256 |
 
-## Connect your AI (MCP, URNs &amp; Grounded Skill)
+## Connect AI Agents (Zero-Hallucination Grounding)
 
-- **Public Tipiṭaka HTTP MCP** (stateless Streamable HTTP, no account required):
+- **Public Tipiṭaka Streamable HTTP MCP** (stateless, no API key):
   ```text
   https://dhammapada-cosmos.laceypigeon64.chatgpt.site/api/mcp
   ```
-- **Unified 11-tool local MCP + AI Skill:** [`dhamma-research-mcp`](https://github.com/DhammaAtlas/dhamma-research-mcp) · [`dhamma-atlas-research/SKILL.md`](https://github.com/DhammaAtlas/dhamma-research-mcp/blob/main/skills/dhamma-atlas-research/SKILL.md)
-- **Developer Portal &amp; `llms.txt`:** [dhamma-atlas-nibbana.web.app/developers/](https://dhamma-atlas-nibbana.web.app/developers/) · [`llms.txt`](https://dhamma-atlas-nibbana.web.app/llms.txt) · [Verify a Quote](https://dhamma-atlas-nibbana.web.app/verify/) · [Daily Study](https://dhamma-atlas-nibbana.web.app/daily/)
+- **Unified 11-Tool MCP + Cloudflare Worker + Grounded AI Skill:** [`dhamma-research-mcp`](https://github.com/DhammaAtlas/dhamma-research-mcp) · [`SKILL.md`](https://github.com/DhammaAtlas/dhamma-research-mcp/blob/main/skills/dhamma-atlas-research/SKILL.md)
+- **Machine-Readable Manifest & Endpoints:** [`/llms.txt`](https://dhamma-atlas-nibbana.web.app/llms.txt) · [`/search-index.json`](https://dhamma-atlas-nibbana.web.app/search-index.json) · [`/verify/misattributions.json`](https://dhamma-atlas-nibbana.web.app/verify/misattributions.json) · [Developers & Citation Generator](https://dhamma-atlas-nibbana.web.app/developers/)
+- **Stable URN Grammar:** `dhamma:concept/<id>` · `dhamma:jataka/<id>` · `dhamma:place/<id>` · `dhamma:tipitaka/<sutta_uid>`
 
-## Our approach
+## Editorial & Scholarly Principles
 
-- **Evidence first:** source references, pinned editions, cryptographic provenance, and transparent review/quarantine status.
-- **Connected multilingual exploration:** Pāli, Sinhala, and English knowledge graphs with accessible 2D fallbacks and parchment/night reading modes.
-- **Open and reproducible:** quote-free public datasets, documented pipelines, and automated verification that respects all upstream source licences.
+- **Evidence first:** Every link, receipt, and historical site carries cryptographic provenance (`SHA-256`) and explicit evidence tiers (`attested_in_canon`, chronicle/commentary, archaeological status).
+- **Quote-free public files:** Public snapshots never republish copyrighted verse text; they link directly to pinned primary editions (Tipitaka.lk / Buddha Jayanthi Tipiṭaka, SuttaCentral Bilara CC0, 1895 public-domain Chalmers/Cowell Jātaka).
+- **Honest scope disclosure:** Absence from an indexed snapshot reflects current coverage only and never proves absence from Buddhist literature.
 
 ## Contribute
 
-Developers, researchers, translators, and readers are welcome. Read our [Contributing Guide](https://github.com/DhammaAtlas/.github/blob/main/CONTRIBUTING.md), report a bug or source correction via an issue, or open a pull request. We value careful scholarship, respectful discussion, and useful open tools.
-
-[Browse all public repositories](https://github.com/orgs/DhammaAtlas/repositories)
+Scholars, translators, historians, and developers are welcome. See [CONTRIBUTING.md](https://github.com/DhammaAtlas/.github/blob/main/CONTRIBUTING.md) and [SECURITY.md](https://github.com/DhammaAtlas/.github/blob/main/SECURITY.md), or [browse all public repositories](https://github.com/orgs/DhammaAtlas/repositories).
